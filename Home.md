@@ -1,1 +1,2 @@
-# Home - fea3d.exe
+# Home
+# 3D Finite Element Analysis
